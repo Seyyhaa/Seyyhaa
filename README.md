@@ -41,20 +41,30 @@ Hi there! I'm **Kruy Seyha**, a passionate **Software Engineering Student** from
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,c,cpp,react,js,express,nodejs,mysql,github,git,unity,blender,cs,html,css,dart,flutter,next,prisma,vscode&theme=dark&perline=10" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,react,js,fastapi,express,nodejs,mysql,postgres,github,git,unity,blender,cs,html,css,dart,flutter,next,prisma,nginx,vscode&theme=dark&perline=10" alt="Tech Stack" />
 </p>
 
-**Languages & Frameworks:** Java • C • C++ • C# • JavaScript • Dart • HTML • CSS
+**Languages & Frameworks:** Java • Python • C • C++ • C# • JavaScript • Dart • HTML • CSS
 
 **Frontend:** React • Flutter • Next.js
 
-**Backend:** Node.js • Express • Prisma • Sequelize • NextAuth
+**Backend:** FastAPI • Node.js • Express • Prisma • Sequelize • NextAuth
 
-**Database:** MySQL
+**Architecture:** Microservices
+
+**Databases:** MySQL • PostgreSQL
 
 **Game Development:** Unity • Blender
 
-**Tools:** Git • GitHub • CapCut
+**Tools:** Git • GitHub • Beekeeper Studio • Traefik • Nginx • CapCut
+
+---
+
+## Experience & Achievements
+
+- **Database Trainer (Volunteer)**: Volunteered as a database trainer.
+- **Backend Developer Intern — iOne Co., Ltd**: Gained experience in backend development through an internship.
+- **Mentor — Next Gen Engagement Program**: Won the **Best Social Impact Award** for my mentorship in the Competition.
 
 ---
 
