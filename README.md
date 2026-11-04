@@ -118,7 +118,7 @@ Hi there! I'm **Kruy Seyha**, a passionate **Software Engineering Student** from
     <img src="https://img.shields.io/badge/GitHub-Seyyhaa-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   &nbsp;
-  <a href="www.linkedin.com/in/seyha-kruy">
+  <a href="https://www.linkedin.com/in/seyha-kruy">
     <img src="https://img.shields.io/badge/LinkedIn-Kruy%20Seyha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
