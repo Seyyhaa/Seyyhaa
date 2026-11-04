@@ -50,7 +50,7 @@ Hi there! I'm **Kruy Seyha**, a passionate **Software Engineering Student** from
 
 **Backend:** FastAPI • Node.js • Express • Prisma • Sequelize • NextAuth
 
-**Architecture:** Microservices
+**Architecture:** Monolithic Architecture • Microservices
 
 **Databases:** MySQL • PostgreSQL
 
