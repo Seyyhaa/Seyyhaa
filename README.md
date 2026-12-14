@@ -15,12 +15,12 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Kruy%20Seyha&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Software%20Engineering%20Student%20%7C%20Cambodia&descAlignY=55&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Kruy%20Seyha&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=DevOps%20%7C%20Full%20Stack%20%7C%20Mobile%20%7C%20Game%20Developer&descAlignY=55&descAlign=50" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&width=500&lines=Hi+My+name+is+Seyha;Mobile+Development;React+Learner;Game+Developer;VR+Education+Game" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&width=500&lines=Hi+My+name+is+Seyha;DevOps+Engineer;Full+Stack+Developer;Mobile+Development;Game+Developer;Microservices+%26+Observability;Open+to+Internship+%2F+Junior+Roles" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,12 +28,13 @@ Here are some ideas to get you started:
 
 ## 👨‍💻 About Me
 
-Hi there! I'm **Kruy Seyha**, a passionate **Software Engineering Student** from **Cambodia**. I love building things, solving problems, exploring new technologies and LEARNING is my habbit.
+Hi there! I'm **Kruy Seyha**, a **DevOps & Full Stack Developer** and Year 4 **Software Engineering** student at **CADT**, Cambodia. I enjoy building systems end to end, from the UI and APIs to the containers, pipelines and dashboards that keep them running. LEARNING is my habit.
 
-- Currently studying **Software Engineering**
-- Interested in **Backend Systems**, **Databases**, and **Web Development**
-- Always learning and exploring new technologies
-- Open to collaborating on interesting projects
+- Building **microservices** with **FastAPI**, **PostgreSQL**, **Kafka** and a **Next.js** frontend
+- Running stacks with **Docker Compose**, **Nginx/Traefik** and **GitHub Actions** CI
+- Monitoring with **Prometheus**, **Grafana**, **Loki** and **Grafana Alloy**
+- Background in **Backend Systems**, **Databases**, mobile (**Flutter**) and game development (**Unity**)
+- 💼 **Currently seeking an Internship or Junior opportunity** in **DevOps** or **Full Stack Development**
 - Fun fact: I enjoy solving complex problems, make my day with coding and thinking the SOLUTION.
 
 ---
@@ -41,22 +42,28 @@ Hi there! I'm **Kruy Seyha**, a passionate **Software Engineering Student** from
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,react,js,fastapi,express,nodejs,mysql,postgres,github,git,unity,blender,cs,html,css,dart,flutter,next,prisma,nginx,vscode&theme=dark&perline=10" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,cs,js,ts,dart,html,css,react,next,tailwind,flutter,fastapi,nodejs,express,prisma,mysql,postgres,kafka,docker,nginx,githubactions,prometheus,grafana,git,github,unity,blender,vscode&theme=dark&perline=11" alt="Tech Stack" />
 </p>
 
-**Languages & Frameworks:** Java • Python • C • C++ • C# • JavaScript • Dart • HTML • CSS
+**Languages & Frameworks:** Java • Python • C • C++ • C# • JavaScript • TypeScript • Dart • HTML • CSS
 
-**Frontend:** React • Flutter • Next.js
+**Frontend:** React • Next.js • Tailwind CSS • Flutter
 
-**Backend:** FastAPI • Node.js • Express • Prisma • Sequelize • NextAuth
+**Backend:** FastAPI • Node.js • Express • Prisma • Sequelize • Alembic • NextAuth • Kafka
 
-**Architecture:** Monolithic Architecture • Microservices
+**Architecture:** Monolithic Architecture • Microservices • Event-Driven (Transactional Outbox)
 
 **Databases:** MySQL • PostgreSQL
 
+**DevOps & Cloud:** Docker • Docker Compose • GitHub Actions • Nginx • Traefik • Cloudflare R2
+
+**Observability:** Grafana • Grafana Alloy • Loki • Prometheus • Alertmanager • cAdvisor
+
+**Testing:** Pytest • Playwright
+
 **Game Development:** Unity • Blender
 
-**Tools:** Git • GitHub • Beekeeper Studio • Traefik • Nginx • CapCut
+**Tools:** Git • GitHub • VS Code • Beekeeper Studio • Mailpit • CapCut
 
 ---
 
@@ -72,6 +79,8 @@ Hi there! I'm **Kruy Seyha**, a passionate **Software Engineering Student** from
 
 | Projects | Description |
 |---------|-------------|
+| **[MotoKh — Motorbike Rental Platform](https://github.com/Seyyhaa/rental-global)** | A multi-tenant motorbike & bicycle rental platform for Cambodia: 5 FastAPI microservices (identity, fleet, booking, payments, media) with PostgreSQL, Kafka, a Next.js frontend, Docker Compose, and Prometheus/Grafana/Loki/Alloy observability |
+| **Domner** | A new project — description coming soon |
 | **VR Educational Game** | An immersive virtual reality game designed for educational purposes |
 | **HealMe Diary Project** | A personal  diary application for mental health tracking and analysis feature |
 | **Online Learning Platform** | A comprehensive e-learning platform for online education |
@@ -104,12 +113,12 @@ Hi there! I'm **Kruy Seyha**, a passionate **Software Engineering Student** from
 
 ## 🌱 Currently Learning
 
-- Deepening my knowledge of **Dart** and **Flutter**
-- Exploring **React Js** and modern frontend patterns
-- Mastering **Database Design** and SQL optimization
-- Building **Vr Education Game** and exploring new technologies(Blender&Unity).
+- 🔍 **Currently seeking an Internship or Junior opportunity** in **DevOps** or **Full Stack Development**
+- Going deeper into **observability**: Grafana dashboards, Loki log queries, Alloy pipelines and alerting
+- Improving **CI/CD** and container workflows with **Docker** and **GitHub Actions**
+- Strengthening **microservices** design: event-driven messaging with **Kafka** and service reliability
 
----
+
 
 ## My Connections
 
